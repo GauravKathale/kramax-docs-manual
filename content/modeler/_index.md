@@ -8,7 +8,7 @@ menu:
     name: "Modeler"
     identifier: "modeler"
     parent: "manual"
-    pre: "Desktop Application for modeling BPMN, DMN and CMMN. *Works with Kramax 1.0.0 and above.*"
+    pre: "Desktop Application for modeling BPMN and DMN. *Works with Kramax 1.0.0 and above.*"
 
 ---
 

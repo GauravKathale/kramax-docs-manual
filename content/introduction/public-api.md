@@ -27,7 +27,6 @@ All non-implementation Java packages (package name does not contain `impl`) of t
 * `kramax-engine-cdi`
 * `kramax-engine-dmn`
 * `kramax-bpmn-model`
-* `kramax-cmmn-model`
 * `kramax-dmn-model`
 * `kramax-spin-core`
 * `kramax-connect-core`

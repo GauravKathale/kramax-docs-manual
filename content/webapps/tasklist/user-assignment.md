@@ -14,7 +14,7 @@ For users to be able to work on the tasks they should work on, they must be able
 
 This works as follows:
 
-1. Initial Assignment: when a task is created, it is initially assigned to a user or group according to the configuration in the BPMN process (or the CMMN case).
+1. Initial Assignment: when a task is created, it is initially assigned to a user or group according to the configuration in the BPMN process.
 2. Building Filters: [filters][filter] then allow users to find tasks which are assigned to them or to the groups they belong to.
 3. Claiming group tasks: if a task is not directly assigned to a given user, the user must claim the task before working on it.
 
@@ -22,10 +22,9 @@ This works as follows:
 
 {{< img src="../img/tasklist-task-form-modeler.png" title="User Task Assignment" >}}
 
-You can read up on how to implement the inital user assignment for BPMN User Tasks and CMMN Human Tasks in the corresponding reference sections:
+You can read up on how to implement the inital user assignment for BPMN User Tasks in the reference section:
 
 * [Implementing user assignments for BPMN User Tasks][bpmn-user-assignment]
-* [Implementing user assignments for CMMN Human Tasks][cmmn-user-assignment]
 
 # Claiming a task in Tasklist
 
@@ -35,5 +34,4 @@ Claiming a task sets the assignee of the task to the user who claimed the task.
 See the [Claiming, unclaiming and reassigning tasks]({{< relref "/webapps/tasklist/dashboard.md#claim-unclaim-and-reassign-tasks" >}}) section for more information.
 
 [bpmn-user-assignment]: {{< relref "/reference/bpmn20/tasks/user-task.md#user-assignment" >}}
-[cmmn-user-assignment]: {{< relref "/reference/cmmn11/tasks/human-task.md#user-assignment" >}}
 [filter]: {{< relref "/webapps/tasklist/filters.md" >}}

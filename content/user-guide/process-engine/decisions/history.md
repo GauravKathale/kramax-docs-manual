@@ -11,8 +11,7 @@ menu:
     pre: "Audit evaluated Decisions"
 ---
 
-After a decision definition has been evaluated either from a BPMN process, CMMN
-case or through the Decision Service, the inputs and outputs are saved in the
+After a decision definition has been evaluated either from a BPMN process or through the Decision Service, the inputs and outputs are saved in the
 History of the platform. The history entity is of type
 `HistoricDecisionInstance` and has the event type `evaluate`.
 
@@ -62,28 +61,6 @@ historicDecisionInstances = historyService
 historicDecisionInstances = historyService
   .createHistoricDecisionInstanceQuery()
   .processInstanceId("processInstanceId")
-  .list();
-```
-
-Decisions which were evaluated from a [CMMN decision task] can be filtered
-by the case definition id or key and case instance id.
-
-```java
-HistoryService historyService = processEngine.getHistoryService();
-
-List<HistoricDecisionInstance> historicDecisionInstances = historyService
-  .createHistoricDecisionInstanceQuery()
-  .caseDefinitionId("caseDefinitionId")
-  .list();
-
-historicDecisionInstances = historyService
-  .createHistoricDecisionInstanceQuery()
-  .caseDefinitionKey("caseDefinitionKey")
-  .list();
-
-historicDecisionInstances = historyService
-  .createHistoricDecisionInstanceQuery()
-  .caseInstanceId("caseInstanceId")
   .list();
 ```
 
@@ -218,4 +195,3 @@ You can audit the evaluated decision definitions in the [Cockpit] webapp.
 [History and Audit Event Log]: {{< relref "/user-guide/process-engine/history/history-configuration.md" >}}
 [DMN 1.3 reference]: {{< relref "/reference/dmn/decision-table/hit-policy.md" >}}
 [BPMN business rule task]: {{< relref "/reference/bpmn20/tasks/business-rule-task.md#using-kramax-dmn-engine" >}}
-[CMMN decision task]: {{< relref "/reference/cmmn11/tasks/decision-task.md" >}}

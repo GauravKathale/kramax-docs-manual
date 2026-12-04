@@ -170,18 +170,6 @@ The process engine logs on the following categories
     <td>logs the start and end of all commands that the engine performs</td>
   </tr>
   <tr>
-    <td><code>org.vodafone.kramax.bpm.engine.cmmn.behavior</code></td>
-    <td>logs exceptions that occur during cmmn execution for incompatible cmmn behavior</td>
-  </tr>
-  <tr>
-    <td><code>org.vodafone.kramax.bpm.engine.cmmn.operation</code></td>
-    <td>logs exceptions during execution of cmmn operations</td>
-  </tr>
-  <tr>
-    <td><code>org.vodafone.kramax.bpm.engine.cmmn.transformer</code></td>
-    <td>logs cmmn transformer operations performed by the engine</td>
-  </tr>
-  <tr>
     <td><code>org.vodafone.kramax.bpm.engine.context</code></td>
     <td>
       command context logs including executing atomic operations and bpmn stack traces during exceptions<br/>
@@ -302,7 +290,6 @@ However, some of the statements are not covered by only these two loggers. The f
 * `org.vodafone.kramax.bpm.engine.impl.persistence.entity`
 * `org.vodafone.kramax.bpm.engine.impl.history.event`
 * `org.vodafone.kramax.bpm.engine.impl.batch`
-* `org.vodafone.kramax.bpm.engine.impl.cmmn.entity`
 * `org.vodafone.kramax.bpm.engine.impl.dmn.entity.repository`
 * `org.vodafone.kramax.bpm.engine.history`
 

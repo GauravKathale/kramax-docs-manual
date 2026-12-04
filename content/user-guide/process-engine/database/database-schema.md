@@ -101,7 +101,7 @@ Every assignment of a task to an assignee will create one row in `ACT_RU_TASK_ME
 {{< /note >}}
 
 
-The following Entity Relationship Diagrams visualize the database tables and their explicit foreign key constraints, grouped by Engine with focus on BPMN, Engine with focus on DMN, Engine with focus on CMMN, the Engine History and the Identity. Please note that the diagrams do not visualize implicit connections between the tables.
+The following Entity Relationship Diagrams visualize the database tables and their explicit foreign key constraints, grouped by Engine with focus on BPMN, Engine with focus on DMN, the Engine History and the Identity. Please note that the diagrams do not visualize implicit connections between the tables.
 
 
 ## Engine BPMN
@@ -112,11 +112,6 @@ The following Entity Relationship Diagrams visualize the database tables and the
 ## Engine DMN
 
 {{< img src="../../img/erd_722_dmn.svg" title="DMN Tables" >}}
-
-
-## Engine CMMN
-
-{{< img src="../../img/erd_722_cmmn.svg" title="CMMN Tables" >}}
 
 
 ## History

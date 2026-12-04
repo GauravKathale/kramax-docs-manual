@@ -284,9 +284,9 @@ The following is a list with the most commonly used process engine configuration
         When set to <code>false</code>, the following behavior changes:
         <ul>
          <li>The automated schema maintenance (creating and dropping tables, see property <code>databaseSchemaUpdate</code>)
-           does not cover the tables required for CMMN execution.</li>
-         <li>CMMN resources are not deployed as case definitions to the engine.</li>
-         <li>Tasks from CMMN cases are not returned by the task query.</li>
+           does not cover the case tables.</li>
+         <li>Case resources are not deployed to the engine.</li>
+         <li>Case tasks are not returned by the task query.</li>
        </ul>
         Default value is <code>true</code>.
       <p>
@@ -1281,7 +1281,7 @@ The history time to live defines the number of days using a time specified by th
   <tr id="enforceHistoryTimeToLive">
     <td><code>enforceHistoryTimeToLive</code></td>
     <td>Boolean</td>
-    <td>Feature flag that prevents the deployment or redeployment of any model resource (BPMN, DMN, CMMN) that contains a <code>historyTimeToLive</code> of <code>null</code> by throwing a <code>ProcessEngineException</code>. Default value: <code>true</code>.
+    <td>Feature flag that prevents the deployment or redeployment of any model resource (BPMN, DMN) that contains a <code>historyTimeToLive</code> of <code>null</code> by throwing a <code>ProcessEngineException</code>. Default value: <code>true</code>.
     </td>
   </tr>
   <tr>

@@ -87,9 +87,6 @@ Once you completed a Getting Started Guide, you may find the following topics us
           <a href="{{< relref "/reference/bpmn20/" >}}">BPMN 2.0</a>
         </li>
         <li>
-          <a href="{{< relref "/reference/cmmn11/" >}}">CMMN 1.1</a>
-        </li>
-        <li>
           <a href="{{< relref "/reference/dmn/" >}}">DMN 1.3</a>
         </li>
         <li>

@@ -623,7 +623,7 @@ Embedded/Event/Transaction sub processes can be mapped interchangeably. For exam
 
 ### Call Activity
 
-Call activities are migrated like any other activity. The called instance, be it a BPMN process or a CMMN case, is not changed. It can be migrated separately.
+Call activities are migrated like any other activity. The called process instance is not changed. It can be migrated separately.
 
 
 ## Flow Node Markers

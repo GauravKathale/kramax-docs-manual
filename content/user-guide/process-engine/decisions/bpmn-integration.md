@@ -5,16 +5,16 @@ weight: 40
 
 menu:
   main:
-    name: "Decisions in BPMN & CMMN"
+    name: "Decisions in BPMN"
     identifier: "user-guide-process-engine-decisions-bpmn"
     parent: "user-guide-process-engine-decisions"
-    pre: "Invoke Decisions from BPMN Processes and CMMN Cases"
+    pre: "Invoke Decisions from BPMN Processes"
 ---
 
 
-# BPMN & CMMN Integration
+# BPMN Integration
 
-This section explains how to invoke DMN decision from BPMN and CMMN.
+This section explains how to invoke DMN decision from BPMN.
 
 ## BPMN Business Rule Task
 
@@ -44,32 +44,6 @@ definition. The decision definition is evaluated when the task is executed.
 
 For more information on how to reference a decision definition from a business
 rule task, please refer to the [BPMN 2.0 reference][business rule task].
-
-## DMN Decision Task
-
-The CMMN decision task references a [deployed] decision definition.
-The decision definition is invoked when the task is activated.
-
-```xml
-<definitions id="definitions"
-                  xmlns="http://www.omg.org/spec/CMMN/20151109/MODEL"
-                  xmlns:camunda="http://camunda.org/schema/1.0/cmmn"
-                  targetNamespace="Examples">
-  <case id="case">
-    <casePlanModel id="CasePlanModel_1">
-      <planItem id="PI_DecisionTask_1" definitionRef="DecisionTask_1" />
-      <decisionTask id="DecisionTask_1"
-                    decisionRef="myDecision"
-                    camunda:mapDecisionResult="singleEntry"
-                    camunda:resultVariable="result">
-      </decisionTask>
-    </casePlanModel>
-  </case>
-</definitions>
-```
-
-For more information on how to reference a decision definition from a decision
-task, please refer to the [CMMN 1.1 reference][decision task].
 
 # The Decision Result
 
@@ -117,7 +91,7 @@ using a predefined or a custom mapping of the decision result, if necessary.
 
 The engine includes predefined mappings of the decision result for common use
 cases. The mapping is similar to an [output variable mapping]. It extracts a
-value from the decision result which is saved in a process/case variable. The
+value from the decision result which is saved in a process variable. The
 following mappings are available:
 
 <table class="table table-striped">
@@ -166,23 +140,14 @@ relref "#limitations-of-the-serialization-of-the-mapping-result" >}}).
 
 {{< /note >}}
 
-To specify the name of the process/case variable to store the result of the
+To specify the name of the process variable to store the result of the
 mapping, the `camunda:resultVariable` attribute is used.
 
-BPMN:
 ```xml
 <businessRuleTask id="businessRuleTask"
                   camunda:decisionRef="myDecision"
                   camunda:mapDecisionResult="singleEntry"
                   camunda:resultVariable="result" />
-```
-
-CMMN:
-```xml
-<decisionTask id="DecisionTask_1"
-              decisionRef="myDecision"
-              camunda:mapDecisionResult="singleEntry"
-              camunda:resultVariable="result">
 ```
 
 {{< note title="Name of the Result Variable" class="warning" >}}
@@ -258,43 +223,12 @@ public class MyDecisionResultListener implements ExecutionListener {
 }
 ```
 
-### Custom Mapping to Case Variables
-
-If a decision task is used to invoke a decision inside a CMMN case, the
-decision result can be passed to a case variable by using a case execution
-listener which is attached to the decision task.
-
-```xml
-<decisionTask id="decisionTask" decisionRef="myDecision">
-  <extensionElements>
-    <camunda:caseExecutionListener event="complete"
-      class="org.vodafone.kramax.bpm.example.MyDecisionResultListener" />
-  </extensionElements>
-</decisionTask>
-```
-
-```java
-public class MyDecisionResultListener implements CaseExecutionListener {
-
-  @Override
-  public void notify(DelegateCaseExecution caseExecution) throws Exception;
-    DmnDecisionResult decisionResult = (DmnDecisionResult) caseExecution.getVariable("decisionResult");
-    String result = decisionResult.getSingleResult().get("result");
-    String reason = decisionResult.getSingleResult().get("reason");
-    // ...
-    caseExecution.setVariable("result", result);
-    // ...
-  }
-
-}
-```
-
 ## Limitations of the Serialization of the Mapping Result
 
 The predefined mappings `singleResult`, `collectEntries` and `resultList` map
 the decision result to Java collections. The implementation of the collections
 depends on the used JDK and contains untyped values as Objects. When a collection
-is saved as process/case variable then it is serialized as object value because
+is saved as process variable then it is serialized as object value because
 there is no suitable primitive value type. Depending on the used [object value
 serialization], this can lead to deserialization problems.
 
@@ -309,7 +243,7 @@ default.
 The same problems can occur by using a custom output variable mapping since
 `DmnDecisionResult` has methods that return the same collections as the
 predefined mappers. Additionally, it is not recommended to save a
-`DmnDecisionResult` or a `DmnDecisionResultEntries` as process/case variable because
+`DmnDecisionResult` or a `DmnDecisionResultEntries` as process variable because
 the underlying implementation can change in a new version of Kramax.
 
 To prevent any of these problems, you should use primitive variables only.
@@ -321,10 +255,10 @@ by yourself.
 DMN Decision tables and Decision Literal Expressions contain multiple expressions which will be evaluated by the
 DMN engine. For more information about the expressions of a decision
 please see our [DMN 1.3 reference][decision table]. These expressions can
-access all process/case variables which are available in the scope of the
+access all process variables which are available in the scope of the
 calling task. The variables are provided through a read-only variable context.
 
-As a shorthand, process/case variables can be directly referenced by name in
+As a shorthand, process variables can be directly referenced by name in
 expressions. For example, if a process variable `foo` exists, then this
 variable can be used in an input expression, input entry and output entry of a decision table 
 by its name.
@@ -333,7 +267,7 @@ by its name.
 <input id="input">
   <!--
     this input expression will return the value
-    of the process/case variable `foo`
+    of the process variable `foo`
   -->
   <inputExpression>
     <text>foo</text>
@@ -341,7 +275,7 @@ by its name.
 </input>
 ```
 
-The returned value of the process/case variable in the expression will
+The returned value of the process variable in the expression will
 be a normal object and not a [typed value][Typed Value API]. If you want
 to use the typed value in your expression, you have to get the variable
 from the variable context. The following snippet does the same as the above
@@ -352,7 +286,7 @@ its unwrapped value.
 <input id="input">
   <!--
     this input expression uses the variable context to
-    get the typed value of the process/case variable `foo`
+    get the typed value of the process variable `foo`
   -->
   <inputExpression>
     <text>
@@ -414,7 +348,6 @@ in the platform, not only in DMN decisions.
 [decision literal expression]: {{< relref "/reference/dmn/decision-literal-expression/_index.md" >}}
 [deployed]: {{< relref "/user-guide/process-engine/decisions/repository.md" >}}
 [business rule task]: {{< relref "/reference/bpmn20/tasks/business-rule-task.md" >}}
-[decision task]: {{< relref "/reference/cmmn11/tasks/decision-task.md" >}}
 [Typed Value API]: {{< relref "/user-guide/process-engine/variables.md#typed-value-api" >}}
 [object value serialization]: {{< relref "/user-guide/process-engine/variables.md#object-value-serialization" >}}
 [output variable mapping]: {{< relref "/user-guide/process-engine/variables.md#input-output-variable-mapping" >}}

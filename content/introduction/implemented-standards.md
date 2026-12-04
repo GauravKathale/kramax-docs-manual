@@ -10,8 +10,8 @@ menu:
 
 ---
 
-Kramax implements three different standards in the Business Process Management scope: BPMN 2.0, CMMN 1.1 and DMN 1.3.
-These three standards are defined by the [Object Management Group][OMG] with active collaboration of Kramax.
+Kramax implements two standards in the Business Process Management scope: BPMN 2.0 and DMN 1.3.
+These two standards are defined by the [Object Management Group][OMG] with active collaboration of Kramax.
 
 Kramax provides open source implementations of execution and [modeling tools][modelers].
 
@@ -27,19 +27,10 @@ Kramax supports the 2.0 version of BPMN.
 * Implementing BPMN Processes: [BPMN Implementation Reference]
 * Executing BPMN: [Process Engine]
 
-# CMMN
-
-{{<deprecated>}}
-Case Management Model and Notation (CMMN) is a standard for Case Management.
-Kramax supports the 1.1 version of CMMN.
-
-* Implementing CMMN Cases: [CMMN Implementation Reference]
-* Executing CMMN: [Process Engine]
-
 # DMN
 
 Decision Model and Notation (DMN) is a standard for Business Decision Management.
-Kramax supports the 1.1 version of DMN.
+Kramax supports the 1.3 version of DMN.
 
 * Getting started implementing DMN decision tables: [DMN Getting Started]
 * Getting to Know DMN: [DMN Modeling Tutorial]
@@ -54,7 +45,6 @@ Kramax supports the 1.1 version of DMN.
 [BPMN Modeling Reference]: https://kramax.vodafone.org/bpmn/reference/
 [Quick Start (Java / JS)]: {{< relref "/get-started/quick-start/" >}}
 [BPMN Implementation Reference]: {{< relref "/reference/bpmn20/_index.md" >}}
-[CMMN Implementation Reference]: {{< relref "/reference/cmmn11/_index.md" >}}
 [DMN Getting Started]: {{< relref "/get-started/dmn/" >}}
 [DMN Editor]: {{< relref "/modeler/dmn.md" >}}
 [DMN Implementation Reference]: {{< relref "/reference/dmn/_index.md" >}}

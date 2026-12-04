@@ -201,9 +201,9 @@ See the Spring Security OAuth2 Integration's [Security Recommendations]({{< relr
 
 [Deployments]({{< relref "/user-guide/process-engine/deployments.md" >}}) to the process engine can contain resources that are interpreted like code:
 
-* BPMN, DMN, CMMN models that the process engine executes on the Kramax server
-* Scripts and templates in various languages (Javascript, Groovy, Freemarker, ...) that the BPMN, DMN, CMMN models reference and that the process engine executes on the Kramax server
-* Java EL expressions that BPMN, DMN, CMMN models include and that are executed on the Kramax server
+* BPMN and DMN models that the process engine executes on the Kramax server
+* Scripts and templates in various languages (Javascript, Groovy, Freemarker, ...) that the BPMN and DMN models reference and that the process engine executes on the Kramax server
+* Java EL expressions that BPMN and DMN models include and that are executed on the Kramax server
 * Forms that a client application like Kramax Tasklist renders in the browser of the end user
 
 Kramax does not provide a safe sandbox environment for the execution and rendering of these resources. Attackers that are able to make deployments can effectively perform remote code execution in the Kramax system. It is therefore critical that only trusted users and systems can make deployments. 

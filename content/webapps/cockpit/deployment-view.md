@@ -53,4 +53,4 @@ You can create a new deployment. To do so, click on the deploy icon {{< glyphico
 
 # Definition Resources
 
-For resources that contain definitions (BPMN, DMN and CMMN files), a preview of the diagram or the table is displayed on the right side of the page as well as the version number of the definitions contained in this resource. At the bottom of the page, there is a list of definitions with a link to the respective definition pages. 
+For resources that contain definitions (BPMN and DMN files), a preview of the diagram or the table is displayed on the right side of the page as well as the version number of the definitions contained in this resource. At the bottom of the page, there is a list of definitions with a link to the respective definition pages. 

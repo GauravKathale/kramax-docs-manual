@@ -228,8 +228,8 @@ For further details on the functionality of error event definitions in the conte
 
 ## Value
 
-Different BPMN and CMMN elements allow to specify their content or an attribute value by an
-expression. Please see the corresponding sections for [BPMN][] and [CMMN][] in the references
+Different BPMN elements allow to specify their content or an attribute value by an
+expression. Please see the corresponding section for [BPMN][] in the references
 for more detailed examples.
 
 
@@ -279,11 +279,6 @@ evaluating expressions:
       <td><code>externalTask</code></td>
       <td><code>{{< javadocref page="org/vodafone/kramax/bpm/engine/externaltask/ExternalTask.html" text="ExternalTask" >}}</code></td>
       <td>Available during an external task context activity (e.g. in <a href="{{< relref "/reference/bpmn20/custom-extensions/extension-elements.md#erroreventdefinition" >}}">camunda:errorEventDefinition</a> expressions).</td>
-    </tr>
-    <tr>
-      <td><code>caseExecution</code></td>
-      <td><code>{{< javadocref page="org/vodafone/kramax/bpm/engine/delegate/DelegateCaseExecution.html" text="DelegateCaseExecution" >}}</code></td>
-      <td>Available in a CMMN execution context.</td>
     </tr>
     <tr>
       <td><code>authenticatedUserId</code></td>
@@ -393,5 +388,4 @@ If the Kramax Spin process engine plugin is activated, the Spin functions `S`,
 [Spring]: {{< relref "/user-guide/spring-framework-integration/_index.md#expression-resolving" >}}
 [CDI]: {{< relref "/user-guide/cdi-java-ee-integration/expression-resolving.md" >}}
 [BPMN]: {{< relref "/reference/bpmn20/_index.md" >}}
-[CMMN]: {{< relref "/reference/cmmn11/_index.md" >}}
 [spin-section]: {{< relref "/user-guide/data-formats/_index.md" >}}

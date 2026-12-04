@@ -53,7 +53,7 @@ an expression which will be evaluated on execution of the task.
     camunda:decisionRefVersion="${decisionVersion}" />
 ```
 
-The output of the decision, also called decision result, is not saved as process variable automatically. It has to pass into a process variable by using a [predefined]({{< relref "/user-guide/process-engine/decisions/bpmn-cmmn.md#predefined-mapping-of-the-decision-result" >}}) or a [custom]({{< relref "/user-guide/process-engine/decisions/bpmn-cmmn.md#custom-mapping-into-process-variables" >}}) mapping of the decision result.
+The output of the decision, also called decision result, is not saved as process variable automatically. It has to pass into a process variable by using a [predefined]({{< relref "/user-guide/process-engine/decisions/bpmn-integration.md#predefined-mapping-of-the-decision-result" >}}) or a [custom]({{< relref "/user-guide/process-engine/decisions/bpmn-integration.md#custom-mapping-into-process-variables" >}}) mapping of the decision result.
 
 In case of a predefined mapping, the `camunda:mapDecisionResult` attribute references the mapper to use. The result of the mapping is saved in the variable which is specified by the `camunda:resultVariable` attribute. If no predefined mapper is set then the `resultList` mapper is used by default.
 
@@ -64,7 +64,7 @@ In case of a predefined mapping, the `camunda:mapDecisionResult` attribute refer
     camunda:resultVariable="result" />
 ```
 
-See the [User Guide]({{< relref "/user-guide/process-engine/decisions/bpmn-cmmn.md#the-decision-result" >}}) for details about the mapping.
+See the [User Guide]({{< relref "/user-guide/process-engine/decisions/bpmn-integration.md#the-decision-result" >}}) for details about the mapping.
 
 {{< note title="Name of the Result Variable" class="warning" >}}
 The result variable should not have the name `decisionResult`, as the decision result itself is saved in a variable with this name. Otherwise, an exception is thrown while saving the result variable.

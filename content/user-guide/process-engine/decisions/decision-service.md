@@ -12,7 +12,7 @@ menu:
 ---
 
 The decision service is a part of the process engine's [Services API]. It allows
-to evaluate a deployed decision definition independently from BPMN and CMMN.
+to evaluate a deployed decision definition independently from BPMN.
 
 # Evaluating a Decision
 

@@ -12,7 +12,7 @@ menu:
 ---
 
 
-Welcome to the Kramax Manual! Kramax is a Java-based framework supporting BPMN for workflow and process automation, CMMN for Case Management and DMN for Business Decision Management. Also see: [Implemented Standards]({{< relref "/introduction/implemented-standards.md" >}}).
+Welcome to the Kramax Manual! Kramax is a Java-based framework supporting BPMN for workflow and process automation and DMN for Business Decision Management. Also see: [Implemented Standards]({{< relref "/introduction/implemented-standards.md" >}}).
 
 Kramax is a fork of Camunda 7 Community Edition framework, which was [announced to be end-of-life and discontinued in October 2025](https://forum.camunda.io/t/important-update-camunda-7-community-edition-end-of-life-announced/50921) by its original maintainer Camunda Services GmbH. Kramax builds upon the forked version and provides continued improvements, extensions, and security fixes as a VODAFONE open source project.
 
@@ -25,14 +25,14 @@ To give you an overview of Kramax, the following illustration shows the most imp
 
 # Process Engine & Infrastructure
 
-* [Process Engine]({{< relref "/user-guide/process-engine/_index.md" >}}) The process engine is a Java library responsible for executing BPMN 2.0 processes, CMMN 1.1 cases and DMN 1.3 decisions. It has a lightweight POJO core and uses a relational database for persistence. ORM mapping is provided by the MyBatis mapping framework.
+* [Process Engine]({{< relref "/user-guide/process-engine/_index.md" >}}) The process engine is a Java library responsible for executing BPMN 2.0 processes and DMN 1.3 decisions. It has a lightweight POJO core and uses a relational database for persistence. ORM mapping is provided by the MyBatis mapping framework.
 * [Spring Framework Integration]({{< relref "/user-guide/spring-framework-integration/_index.md" >}})
 * [CDI/Java EE Integration]({{< relref "/user-guide/cdi-java-ee-integration/_index.md" >}})
 * [Runtime Container Integration]({{< relref "/user-guide/runtime-container-integration/_index.md" >}}) (Integration with application server infrastructure.)
 
 # Modeler
 
-* [Kramax Modeler]({{< relref "/modeler/_index.md" >}}): Modeling tool for BPMN 2.0 and CMMN 1.1 diagrams as well as DMN 1.3 decision tables.
+* [Kramax Modeler]({{< relref "/modeler/_index.md" >}}): Modeling tool for BPMN 2.0 diagrams as well as DMN 1.3 decision tables.
 * [bpmn.io](http://bpmn.io/): Open-source project for the modeling framework and toolkits.
 
 # Web Applications

@@ -170,7 +170,7 @@ Kramax Run is pre-configured to use a file-based H2 database for testing. The da
 
 ## Deploy BPMN Models
 
-In the unpacked distro, you will find a `resources` folder. All files (including BPMN, DMN, CMMN, form, and script files) will be deployed when you start Kramax Run.
+In the unpacked distro, you will find a `resources` folder. All files (including BPMN, DMN, form, and script files) will be deployed when you start Kramax Run.
 
 You can reference forms and scripts in the BPMN diagram with `embedded:deployment:/my-form.html`, `kramax-forms:deployment:/myform.form`, or `deployment:/my-script.js`. The deployment requires adding an extra `/` as a prefix to the filename.
 

@@ -81,7 +81,6 @@ When the [Automatic Resource Deployment]({{< relref "/user-guide/spring-framewor
 <bean id="processEngineConfiguration" class="org.vodafone.kramax.bpm.engine.spring.SpringProcessEngineConfiguration">
   <property name="deploymentResources">
     <array>
-      <value>classpath*:/org/vodafone/kramax/bpm/engine/spring/test/autodeployment/autodeploy.*.cmmn</value>
       <value>classpath*:/org/vodafone/kramax/bpm/engine/spring/test/autodeployment/autodeploy.*.bpmn20.xml</value>
     </array>
   </property>

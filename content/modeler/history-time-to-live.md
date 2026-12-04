@@ -10,7 +10,7 @@ menu:
 
 ---
 
-Each execution of a model resource (BPMN, DMN, and CMMN) generates historic data during execution that is stored in the database. In Kramax, [history cleanup](https://docs.kramax.vodafone.org/user-guide/process-engine/history/) removes this historic data from the database based on a defined **history time to live (HTTL)**.
+Each execution of a model resource (BPMN and DMN) generates historic data during execution that is stored in the database. In Kramax, [history cleanup](https://docs.kramax.vodafone.org/user-guide/process-engine/history/) removes this historic data from the database based on a defined **history time to live (HTTL)**.
 
 Going forward, you must configure HTTL in one of the following ways:
 
