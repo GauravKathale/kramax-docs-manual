@@ -34,7 +34,7 @@ Time to live must be defined under **History cleanup** in the properties panel o
 
 ## History time to live not configured
 
-{{< img outdated="true" src="../img/history-time-to-live.png" title="History Time To Live" >}}
+{{< img src="../img/history-time-to-live.png" title="History Time To Live" >}}
 
 In the screenshot above, note that the time to live must be defined under **History cleanup** in the properties panel on the right side of the screen.
 

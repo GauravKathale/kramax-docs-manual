@@ -22,7 +22,7 @@ You can use the reports section of cockpit to display custom statistics and repo
 Please note that this feature is only included in the enterprise edition of Kramax, it is not available in the community edition.
 {{< /enterprise >}}
 
-{{< img outdated="true" src="../img/duration-report.png" title="Process Instance Duration Report" >}}
+{{< img src="../img/duration-report.png" title="Process Instance Duration Report" >}}
 
 This report shows the average, minimum and maximum duration for a selected process definition and version for a given timeframe. Monthly and quarterly aggregation of the duration times are supported. You can hover over a bar in the bars chart to see the exact values below the chart. You can also switch to the table view to see the exact values for every month or quarter.
 

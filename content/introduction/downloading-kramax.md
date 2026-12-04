@@ -56,8 +56,7 @@ See the [Installation Guide][installation-guide-full] for additional details.
 
 # Download Kramax Modeler
 
-Kramax Modeler is a modeling Tool for BPMN 2.0 and DMN 1.3. Kramax Modeler can be downloaded
-from the [GitHub releases](https://github.com/vodafone/kramax-modeler/releases/latest).
+Kramax Modeler is a modeling Tool for BPMN 2.0 and DMN 1.3.
 
 
 

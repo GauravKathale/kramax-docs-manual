@@ -25,7 +25,7 @@ In the history view, you can restart process instances individually or by a batc
 # Perform Restart 
 
 
-{{< img outdated="true" src="../../img/cockpit-restart.png" title="Process Instance Restart" >}}
+{{< img src="../../img/cockpit-restart.png" title="Process Instance Restart" >}}
 
 A restart of a terminated process instance includes instructions which are displayed in the bottom of the screen, after you have selected the restart tab in the history view (1).  
 

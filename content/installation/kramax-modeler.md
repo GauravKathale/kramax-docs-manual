@@ -45,9 +45,7 @@ Note that you do not need to install the Process Engine if you do not want to ex
 
 # Download
 
-Get the latest release from the [Kramax Modeler GitHub releases](https://github.com/vodafone/kramax-modeler/releases/latest).
-
-Find all available versions on the [releases page](https://github.com/vodafone/kramax-modeler/releases).
+Get the latest release of Kramax Modeler.
 
 # Install
 

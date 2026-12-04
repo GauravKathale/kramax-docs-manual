@@ -13,7 +13,7 @@ menu:
 # Manual Download
 
 The Forms SDK library can be downloaded from
-[Github](https://github.com/kramax/bower-kramax-bpm-sdk-js/releases).
+Github.
 
 
 # Bower

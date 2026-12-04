@@ -18,7 +18,7 @@ menu:
 
 {{< img src="img/create-dmn.png" title="New DMN Diagram" >}}
 
-To start modeling, create a new DMN 1.3 diagram for the Kramax Platform by selecting **Create diagram > Create new DMN diagram (Kramax Platform)** in the top-level menu.
+To start modeling, create a new DMN 1.3 diagram for the Kramax Platform by selecting **File > New File > DMN diagram** in the top-level menu.
 
 ## Start Modeling
 

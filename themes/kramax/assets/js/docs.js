@@ -34800,8 +34800,17 @@ function populateVersionSelector() {
       });
     })
     .catch(function(error) {
-      console.error('Failed to load or process versions.json:', error);
-      versionSelector.innerHTML = '<option>Error loading versions</option>';
+      // versions.json only exists on published builds (e.g. not with a local hugo server),
+      // so fall back to showing the current version instead of an error.
+      console.warn('Could not load versions.json, falling back to current version:', error);
+      const versionMatch = window.location.pathname.match(/manual\/([^/]+)/);
+      const currentVersion = versionMatch ? versionMatch[1] : versionSelector.dataset.currentVersion;
+      versionSelector.innerHTML = '';
+      const option = document.createElement('option');
+      option.textContent = currentVersion || 'latest';
+      option.selected = true;
+      versionSelector.appendChild(option);
+      versionSelector.disabled = true;
     });
 }
 document.addEventListener('DOMContentLoaded', populateVersionSelector);

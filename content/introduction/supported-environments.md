@@ -13,7 +13,7 @@ menu:
 
 Run Kramax in every Java-runnable environment. Kramax is supported with our QA infrastructure in the following environments.
 {{< note title="Supported Environments" class="info" >}}
-  Please note that the environments listed in this section depend on the version of Kramax. Please select the corresponding version of this documentation to see the environment that fits to your version of Kramax. e.g., [supported environments for version 1.0](http://docs.kramax.vodafone.org/1.0/guides/user-guide/#introduction-supported-environments)
+  Please note that the environments listed in this section depend on the version of Kramax. Please select the corresponding version of this documentation to see the environment that fits to your version of Kramax.
 {{< /note >}}
 
 

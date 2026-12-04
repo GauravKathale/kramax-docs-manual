@@ -18,7 +18,7 @@ menu:
 
 {{< img src="img/quickstart-1.png" title="New BPMN Diagram" >}}
 
-To start modeling, create a new BPMN 2.0 diagram for the Kramax Platform by selecting **Create diagram > Create new BPMN diagram (Kramax Platform)** in the top-level menu.
+To start modeling, create a new BPMN 2.0 diagram for the Kramax Platform by selecting **File > New File > BPMN diagram** in the top-level menu.
 
 {{< note class="info" title="Deployment Support" >}}
 BPMN diagrams must be created for the process engine they intend to be deployed on. You cannot run a BPMN diagram modeled for Kramax Platform in Kramax Cloud, or vice versa, at this time. {{< /note >}}

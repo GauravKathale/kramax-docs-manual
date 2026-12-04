@@ -44,7 +44,7 @@
 
   <div class="content">
     <label for="version-select">Version:</label>
-    <select id="version-select" base-url="{{ $.Site.BaseURL }}">
+    <select id="version-select" base-url="{{ $.Site.BaseURL }}" data-current-version="{{ $.Site.Params.version }}">
       <option>Loading versions...</option>
     </select>
   </div>

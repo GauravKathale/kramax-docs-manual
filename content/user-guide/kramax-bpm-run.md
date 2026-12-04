@@ -31,7 +31,7 @@ Kramax Run is a full distribution of Kramax. It includes:
 
 # Starting with Kramax Run
 
-To start with Kramax Run, download the [distribution](https://downloads.camunda.cloud/release/camunda-bpm/run/) ([enterprise](https://downloads.camunda.cloud/enterprise-release/camunda-bpm/run/)) and unpacking it. You will find the following structure:
+To start with Kramax Run, download the distribution and unpack it. You will find the following structure:
 
 ```
 kramax-bpm-run
