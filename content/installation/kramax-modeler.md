@@ -45,7 +45,17 @@ Note that you do not need to install the Process Engine if you do not want to ex
 
 # Download
 
-Get the latest release of Kramax Modeler.
+macOS
+
+Apple Silicon(.dmg): <a href="/downloads/kramax-modeler-1.1.1-dev-mac-arm64.dmg" download>kramax-modeler-1.1.1-dev-mac-arm64.dmg</a>
+
+Intel(.dmg): <a href="/downloads/kramax-modeler-1.1.1-dev-mac-x64.dmg" download>kramax-modeler-1.1.1-dev-mac-x64.dmg</a>
+
+
+Windows
+
+windows(x64): <a href="/downloads/Kramax%20Modeler.exe" download>kramax-modeler-1.1.1-dev.exe</a>
+
 
 # Install
 
