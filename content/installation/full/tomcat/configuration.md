@@ -35,9 +35,9 @@ Edit the file `bpm-platform.xml` located inside the folder `$TOMCAT_HOME/conf` a
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<bpm-platform xmlns="http://www.camunda.org/schema/1.0/BpmPlatform"
+<bpm-platform xmlns="http://kramax.vodafone.org/schema/1.0/BpmPlatform"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://www.camunda.org/schema/1.0/BpmPlatform http://www.camunda.org/schema/1.0/BpmPlatform ">
+  xsi:schemaLocation="http://kramax.vodafone.org/schema/1.0/BpmPlatform http://kramax.vodafone.org/schema/1.0/BpmPlatform ">
   ...
   <process-engine name="default"> ...
     <properties>...</properties>

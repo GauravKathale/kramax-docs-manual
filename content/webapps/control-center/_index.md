@@ -2,6 +2,10 @@
 
 title: 'Control Center'
 weight: 115
+draft: true
+
+cascade:
+  - draft: true
 
 menu:
   main:
