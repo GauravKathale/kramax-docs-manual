@@ -18,7 +18,7 @@ In addition to the [configurable custom links]({{< relref "/webapps/welcome/conf
 
 **Name:** `welcome.dashboard`.
 
-{{< img outdated="true" src="../img/welcome-dashboard-plugin.png" title="Plugin Point" >}}
+{{< img src="../img/welcome-dashboard-plugin.png" title="Plugin Point" >}}
 
 [//]: # (**Name:** `welcome.profile`.)
 

@@ -33,7 +33,6 @@ Several of the filter criteria accept expressions as values. These expressions a
 
 # Common Filters
 
-{{< img outdated="true" src="../img/tasklist-filter-detail.png" title="Filter Details" >}}
 
 In the table below we list some of the more common and useful filters that you can create in Tasklist and how to set them up.
 

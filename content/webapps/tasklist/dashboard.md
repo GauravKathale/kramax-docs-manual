@@ -36,7 +36,6 @@ Depending on whether you have defined a [start form]({{< relref "/user-guide/tas
 
 # Create a standalone task
 
-{{< img outdated="true" src="../img/tasklist-start-task.png" title="Standalone Tasks" >}}
 
 Tasklist offers you the possibility of creating standalone tasks. To do so, click on the *Create task* button. In the screen that appears, you can define a name of the task, the assignee and you can add a description. Once you click on *Save*, the task is created.
 
@@ -67,7 +66,6 @@ If you are searching for a variable of type string, which has a numeric, boolean
 Furthermore, you can copy a link to the current search query to your clipboard by clicking on the <button class="btn btn-xs"><i class="glyphicon glyphicon-link"></i></button> button and you can save search queries to your local browser storage by clicking on the <button class="btn btn-xs"><i class="glyphicon glyphicon-floppy-disk"></i></button> button and inserting a name in the drop down menu that appears. You can then retrieve the search query by clicking on the <button class="btn btn-xs"><i class="glyphicon glyphicon-floppy-disk"></i></button> button and selecting the chosen name in the drop down menu.
 
 ### Case insensitive search (TO BE IMPLEMENTED)
-{{< img outdated="true" src="../img/tasklist-case-insensitive.png" title="Task Search" >}}
 
 Sometimes it is not relevant for your search whether the value is capitalized or not. For search queries for Process-, Task- and Case Variables, you can configure if the search should be performed case sensitive or case insensitive. A case insensitive search for `'Fruits Inc.'` will also return matches for values like `'fruits inc.'` or `'FRUITS Inc.'`.
 
@@ -75,7 +73,6 @@ When your search contains one of the Variables mentioned above, two checkboxes a
 
 ### `IN` operator (TO BE IMPLEMENTED)
 
-{{< img src="../img/tasklist-in-operator.png" title="IN Operator" >}}
 
 Tasklist provides `IN` operator support for the following query criteria:
 
@@ -88,7 +85,6 @@ Occasionally, you may search for multiple query criterion values. The `IN` opera
 To use the `IN` operator, select a query criterion that supports the `IN` operator, and provide the values as a comma-separated list. To adjust the comma-separated list of values,
 start editing by clicking on the value. You can expand the value in a modal dialog for easier editing by clicking on the <button class="btn btn-xs"><i class="glyphicon glyphicon-resize-full"></i></button> button.
 
-{{< img outdated="true" src="../img/tasklist-in-operator-modal.png" title="IN Operator Modal" >}}
 
 # Task view
 

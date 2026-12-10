@@ -81,8 +81,6 @@ the box on the left side in the table header. You can select process instances a
 
 When you are satisfied with your configuration of columns, query criteria, and selection of process instances, click <button class="btn btn-xs"><i class="glyphicon glyphicon-save"></i></button>.
 
-{{< img outdated="true" src="../../img/cockpit-export-modal-dialog.png" title="CSV Export for Process Instances: Modal Dialog" >}}
-
 Clicking the button opens a modal dialog. You can define if you want to export your previous selection of process instances,
 the currently displayed page, or all pages.
 
@@ -94,8 +92,6 @@ Additionally, you can specify process variables by name to enrich the export res
 {{< /note >}}
 
 When clicking **Export CSV**, the backend crunches the requested data and creates a CSV file. This could take a while, depending on the amounts of process instances you want to export.
-
-{{< img outdated="true" src="../../img/cockpit-export-download-as-csv.png" title="CSV Export for Process Instances: Modal Dialog – Download as CSV" >}}
 
 As soon as the request succeeds, you should see a notification that the CSV creation was successful, and the button changes to **Download as CSV**. When you click the button, the download of the CSV file starts.
 
@@ -154,7 +150,6 @@ start editing by clicking on the value. You can expand the value in a modal dial
 
 ## `NOT IN` operator
 
-{{< img outdated="true" src="../../img/cockpit-not-in-operator.png" title="NOT IN Operator" >}}
 Cockpit provides `NOT IN` operator support when filtering for process instances for the following query criteria:
 
 * Process instance ID
@@ -166,7 +161,6 @@ By default, all search criteria are combined with a logical `AND` ([conjunctive 
 <button class="btn btn-xs"><i class="glyphicon glyphicon-resize-full"></i></button>
 button to open a modal dialog.
 
-{{< img outdated="true" src="../../img/cockpit-edit-not-in-criterion-modal.png" title="IN Operator Modal" >}}
 
 {{< comment >}}
 # Delete process definitions
@@ -174,8 +168,6 @@ button to open a modal dialog.
 {{< enterprise >}}
 Please note that this feature is only included in the enterprise edition of Kramax, it is not available in the community edition.
 {{< /enterprise >}}
-
-{{< img outdated="true" src="../../img/cockpit-delete-process-definition.png" title="Delete Process Definition" >}}
 
 Each process definition in the dashboard has a delete action. This action allows to delete all versions of a process definition.
 When proceeding with this action, you can always choose to enable/disable skipping custom listeners. However, if the process definition has process instances running, enabling the cascading flag becomes mandatory.

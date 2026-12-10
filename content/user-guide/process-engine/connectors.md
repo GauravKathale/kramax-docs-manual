@@ -101,9 +101,9 @@ This artifact contains the HTTP and SOAP connectors as well as their dependencie
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<bpm-platform xmlns="http://www.camunda.org/schema/1.0/BpmPlatform"
+<bpm-platform xmlns="http://kramax.vodafone.org/schema/1.0/BpmPlatform"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://www.camunda.org/schema/1.0/BpmPlatform http://www.camunda.org/schema/1.0/BpmPlatform ">
+  xsi:schemaLocation="http://kramax.vodafone.org/schema/1.0/BpmPlatform http://kramax.vodafone.org/schema/1.0/BpmPlatform ">
   ...
   <process-engine name="default">
     ...
@@ -131,26 +131,26 @@ As an example, a shortened configuration of the Kramax SOAP connector implementa
 ```xml
 <serviceTask id="soapRequest" name="Simple SOAP Request">
   <extensionElements>
-    <camunda:connector>
-      <camunda:connectorId>soap-http-connector</camunda:connectorId>
-      <camunda:inputOutput>
-        <camunda:inputParameter name="url">
+    <kramax:connector>
+      <kramax:connectorId>soap-http-connector</kramax:connectorId>
+      <kramax:inputOutput>
+        <kramax:inputParameter name="url">
           http://example.com/webservice
-        </camunda:inputParameter>
-        <camunda:inputParameter name="payload">
+        </kramax:inputParameter>
+        <kramax:inputParameter name="payload">
           <![CDATA[
             <soap:Envelope ...>
               ... // the request envelope
             </soap:Envelope>
           ]]>
-        </camunda:inputParameter>
-        <camunda:outputParameter name="result">
+        </kramax:inputParameter>
+        <kramax:outputParameter name="result">
           <![CDATA[
             ... // process response body
           ]]>
-        </camunda:outputParameter>
-      </camunda:inputOutput>
-    </camunda:connector>
+        </kramax:outputParameter>
+      </kramax:inputOutput>
+    </kramax:connector>
   </extensionElements>
 </serviceTask>
 ```
