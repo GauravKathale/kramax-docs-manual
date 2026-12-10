@@ -52,16 +52,20 @@
   <dl>
 
   {{ range $menuItem.Children }}
-
-    <dt>
-      <a href="{{.URL}}">{{ .Name }}</a>
-    </dt>
-    <dd>
-      {{ if .Pre}}
-        {{ trim .Pre "" | markdownify }}
-      {{ end }}
-    </dd>
-
+    {{ $isDraft := false }}
+    {{ if and .Page .Page.Draft }}
+      {{ $isDraft = true }}
+    {{ end }}
+    {{ if not $isDraft }}
+      <dt>
+        <a href="{{.URL}}">{{ .Name }}</a>
+      </dt>
+      <dd>
+        {{ if .Pre}}
+          {{ trim .Pre "" | markdownify }}
+        {{ end }}
+      </dd>
+    {{ end }}
   {{ end }}
 
   </dl>

@@ -1,16 +1,22 @@
 {{ define "menu-node" }}
-  <li>
-    {{ if .HasChildren }}
-      <a href="{{.URL}}" >{{ .Name }}</a>
-      <ul>
-        {{ range .Children }}
-          {{ template "menu-node" .}}
-        {{ end }}
-      </ul>
-    {{else}}
-      <a href="{{.URL}}" >{{ .Name }}</a>
-    {{end}}
-  </li>
+  {{ $isDraft := false }}
+  {{ if and .Page .Page.Draft }}
+    {{ $isDraft = true }}
+  {{ end }}
+  {{ if not $isDraft }}
+    <li>
+      {{ if .HasChildren }}
+        <a href="{{.URL}}" >{{ .Name }}</a>
+        <ul>
+          {{ range .Children }}
+            {{ template "menu-node" .}}
+          {{ end }}
+        </ul>
+      {{else}}
+        <a href="{{.URL}}" >{{ .Name }}</a>
+      {{end}}
+    </li>
+  {{ end }}
 {{ end }}
 
 <!-- menu start -->

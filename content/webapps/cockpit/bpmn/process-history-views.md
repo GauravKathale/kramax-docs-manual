@@ -1,6 +1,6 @@
 ---
 
-title: 'History in Cockpit'
+title: 'History in Monitoring'
 weight: 40
 expiryDate: 2025-08-31
 

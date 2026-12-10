@@ -1,6 +1,6 @@
 ---
 
-title: 'Cockpit Plugins'
+title: 'Monitoring Plugins'
 weight: 20
 
 menu:
@@ -15,7 +15,7 @@ Cockpit defines a plugin concept to add own functionality without being forced t
 
 
 
-# The Nature of a Cockpit Plugin
+# The Nature of a Monitoring Plugin
 
 A Cockpit plugin is a maven jar project that is included in the Cockpit webapplication as a library dependency. It provides a server-side and a client-side extension to Cockpit.
 

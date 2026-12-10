@@ -1,6 +1,6 @@
 ---
 
-title: 'Auditing of Cockpit Operations'
+title: 'Auditing of Monitoring Operations'
 weight: 45
 expiryDate: 2025-08-31
 
@@ -9,14 +9,14 @@ menu:
     identifier: "user-guide-cockpit-operations"
     parent: "user-guide-cockpit"
     name: "Auditing"
-    pre: "Audit operations performed in Cockpit"
+    pre: "Audit operations performed in Monitoring"
 
 ---
 {{< enterprise >}}
 Please note that this feature is only included in the enterprise edition of Kramax, it is not available in the community edition.
 {{< /enterprise >}}
 
-Since Cockpit is a very powerful tool, it is often desired to inspect which user performed which operation for auditing purposes. Cockpit operations that change state are logged in Kramax's [user operation log]({{< relref "/user-guide/process-engine/history/user-operation-log.md" >}}) that is part of the process engine history. The log allows to understand
+Since Monitoring is a very powerful tool, it is often desired to inspect which user performed which operation for auditing purposes. Monitoring operations that change state are logged in Kramax's [user operation log]({{< relref "/user-guide/process-engine/history/user-operation-log.md" >}}) that is part of the process engine history. The log allows to understand
 
 * which user performed an operation
 * which operation was performed
@@ -26,10 +26,10 @@ Since Cockpit is a very powerful tool, it is often desired to inspect which user
 
 To get a more detailed explanation about the Java and REST API methods to get user operations, check out [this url]({{< relref "/user-guide/process-engine/history/user-operation-log.md#accessing-the-user-operation-log" >}}).
 
-# Operation Log in Cockpit
+# Operation Log in Monitoring
 {{< img src="../img/cockpit-operation-log.png" title="Operation Log" >}}
 
-Cockpit provides the possibility to audit the activities which each user performs. You can find the Operation Log in the top menu bar under the `more` option. The table is a representation of the history of various user operations, and it provides information about changes performed in the past. The rows are grouped by an operation to provide clear insights on the changes produced by each operation. Results can be filtered using the search bar at the top. You can add columns using the dropdown in the top right. They can be removed by clicking the <button class="btn btn-xs"><i class="glyphicon glyphicon-remove"></i></button> next to the corresponding table header.
+Monitoring provides the possibility to audit the activities which each user performs. You can find the Operation Log in the top menu bar under the `more` option. The table is a representation of the history of various user operations, and it provides information about changes performed in the past. The rows are grouped by an operation to provide clear insights on the changes produced by each operation. Results can be filtered using the search bar at the top. You can add columns using the dropdown in the top right. They can be removed by clicking the <button class="btn btn-xs"><i class="glyphicon glyphicon-remove"></i></button> next to the corresponding table header.
 
 ## Operations by a specific User
 To only display Operations performed by a specific User, click in the Search field and select `User ID` from the dropdown and enter the ID of the desired user. The user ID can be copied from a log entry by hovering over the name and clicking on the clipboard Icon.
