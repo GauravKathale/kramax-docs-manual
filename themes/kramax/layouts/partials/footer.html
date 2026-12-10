@@ -21,6 +21,7 @@
   </div><!-- / .page-wrapper -->
 
 
+  {{/*
   {{ with .Site.Params.algolia }}
   <script>
     window.DOCSEARCH_CONFIG = {
@@ -30,6 +31,9 @@
     };
   </script>
   {{ end }}
+  */}}
+
+  <script type="text/javascript" src="{{ "js/search.js" | relURL }}"></script>
 
   {{ $scripts := resources.Get "js/docs.js" | fingerprint }}
 

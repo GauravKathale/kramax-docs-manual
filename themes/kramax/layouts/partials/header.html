@@ -20,13 +20,27 @@
   <meta name="description" content="documentation of VODAFONE Kramax" />
   <meta name="keywords" content="kramax, vodafone, open source, free, Apache License, Apache 2.0, workflow, BPMN, BPMN 2.0, camunda, bpm, BPMS, engine, platform, process, automation, community, documentation" />
   <meta name="author" content="Kramax community" />
-  <meta name="algolia-site-verification"  content="7D377B04DA329B56" />
+  {{/* <meta name="algolia-site-verification"  content="7D377B04DA329B56" /> */}}
 
   <title>{{ .Title }} | docs.kramax.vodafone.org</title>
 
   <meta name="generator" content="Hugo {{hugo.Version}}" />
-  <link rel="icon" href="{{ "img/Kramax_Icon.svg" | relURL }}" type="image/svg+xml">
-  <link rel="icon" href="{{ "img/Kramax_Icon.png" | relURL }}" type="image/png" />
+  <link rel="icon" href="{{ "img/favicon-32.png" | relURL }}" type="image/png" sizes="32x32" />
+  <link rel="icon" href="{{ "img/kramax-logo.png" | relURL }}" type="image/png" sizes="600x600" />
+  <link rel="apple-touch-icon" href="{{ "img/apple-touch-icon.png" | relURL }}" />
+
+  <!-- link preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kramax Docs" />
+  <meta property="og:title" content="{{ .Title }} | docs.kramax.vodafone.org" />
+  <meta property="og:description" content="documentation of VODAFONE Kramax" />
+  <meta property="og:url" content="{{ .Permalink }}" />
+  <meta property="og:image" content="{{ "img/kramax-logo.png" | absURL }}" />
+  <meta property="og:image:width" content="600" />
+  <meta property="og:image:height" content="600" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="{{ .Title }} | docs.kramax.vodafone.org" />
+  <meta name="twitter:image" content="{{ "img/kramax-logo.png" | absURL }}" />
 
   {{ $styles := resources.Get "css/docs.css" | fingerprint }}
 
@@ -47,10 +61,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <nav class="navbar navbar-fixed-top">
   <div class="navbar-container">
     <div class="navbar-header">
-      <a href="{{ .Site.BaseURL | relURL}}">
-      <img src="{{ "img/Kramax_Icon.png" | relURL }}" style="width:40;height:40px; padding:0 5px 7px 0;">
-        <span class="brand-name">Kramax</span>
-        <span class="site-name">Docs</span>
+      <a href="{{ .Site.BaseURL | relURL}}" class="navbar-brand-link">
+        <img src="{{ "img/kramax-header-logo.png" | relURL }}" alt="Kramax" class="navbar-logo">
+        <span class="site-name">Kramax Docs</span>
       </a>
     </div><!-- / .navbar-header -->
 
@@ -68,7 +81,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
 
     <div class="search-field">
-      <div id="docsearch"></div>
+      <div id="docsearch" data-index="{{ "index.json" | relURL }}"></div>
     </div>
 
     <ul class="external-menu">

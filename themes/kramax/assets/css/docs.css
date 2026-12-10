@@ -8188,3 +8188,32 @@ svg circle {
 .content-text table:not([class]) td:first-child {
   min-width: 160px;
 }
+/* Local search */
+.local-search-input {
+  width: 100%; height: 28px; padding: 0 10px; border: 1px solid #ccc; border-radius: 14px;
+  font-size: 14px; box-sizing: border-box; background: #fff; color: #333;
+}
+.local-search-results {
+  position: absolute; top: 34px; right: 0; width: 420px; max-width: 90vw; max-height: 70vh;
+  overflow-y: auto; background: #fff; border: 1px solid #ddd; border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.2); z-index: 1000; text-align: left;
+}
+.local-search-results[hidden] { display: none; }
+.local-search-hit { display: block; padding: 8px 12px; border-bottom: 1px solid #eee; color: #333; text-decoration: none; }
+.local-search-hit:hover, .local-search-hit.active { background: #f0f4ff; }
+.local-search-title { display: block; font-weight: 600; }
+.local-search-section { display: block; font-size: 11px; color: #888; }
+.local-search-snippet { display: block; font-size: 12px; color: #555; margin-top: 2px; }
+.local-search-hit mark { background: #fff3a3; color: inherit; }
+.local-search-empty { padding: 12px; color: #666; }
+
+/* Header logo */
+.navbar-container .navbar-header .navbar-brand-link {
+  display: flex; align-items: center; height: 32px;
+}
+.navbar-container .navbar-header .navbar-logo {
+  display: block; height: 28px; width: auto; margin-right: 8px;
+}
+.navbar-container .navbar-header .site-name {
+  line-height: 1; top: 1px;
+}

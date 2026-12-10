@@ -34920,32 +34920,25 @@ function attachDiagrams () {
 }
 docLoaded(attachDiagrams);
 
+/*
+ * Algolia DocSearch Integration (disabled: replaced by local search, see static/js/search.js)
+ *
+ * var docsearchModule = require('@docsearch/js');
+ * var docsearch = docsearchModule.default || docsearchModule;
+ *
+ * docLoaded(function () {
+ *   var config = window.DOCSEARCH_CONFIG;
+ *   if (!config) return;
+ *   docsearch({
+ *     container: '#docsearch',
+ *     appId: config.appId,
+ *     apiKey: config.apiKey,
+ *     indexName: config.indexName
+ *   });
+ * });
+ */
 
-/********************************************************************\
-* Algolia DocSearch Integration                                                 *
-\********************************************************************/
 
-// Require the Algolia DocSearch package.
-// Falls back to the root module object if '.default' is undefined (CommonJS/ESM bridge)
-var docsearchModule = require('@docsearch/js');
-var docsearch = docsearchModule.default || docsearchModule;
-
-
-docLoaded(function () {
-  // Pull credentials exposed by the Hugo layout template engine
-  var config = window.DOCSEARCH_CONFIG;
-
-  // Graceful exit: Do not initialize UI or throw errors if credentials are not provided
-  if (!config) return;
-
-  // Render the modal-driven search field into our targeting anchor slot
-  docsearch({
-    container: '#docsearch',
-    appId: config.appId,
-    apiKey: config.apiKey,
-    indexName: config.indexName
-  });
-});
 },{"./classList":243,"./utils":245,"@docsearch/js":1,"bpmn-js/lib/Viewer":3,"prismjs":216,"prismjs/components/prism-bash":205,"prismjs/components/prism-css":207,"prismjs/components/prism-css-extras":206,"prismjs/components/prism-git":208,"prismjs/components/prism-http":209,"prismjs/components/prism-java":210,"prismjs/components/prism-less":211,"prismjs/components/prism-markup":212,"prismjs/components/prism-yaml":213,"prismjs/plugins/line-highlight/prism-line-highlight":214,"prismjs/plugins/line-numbers/prism-line-numbers":215,"xhr":241}],245:[function(require,module,exports){
 'use strict';
 /*jshint browser: true*/

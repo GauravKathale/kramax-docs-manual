@@ -1,0 +1,9 @@
+{{- $pages := slice -}}
+{{- range where .Site.RegularPages "Kind" "page" -}}
+  {{- if and (not .Params.hidden) (ne .Title "") -}}
+    {{- $section := "" -}}
+    {{- with .Parent }}{{ $section = .Title }}{{ end -}}
+    {{- $pages = $pages | append (dict "title" .Title "section" $section "url" .RelPermalink "content" (.Plain | truncate 6000)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages | jsonify -}}
